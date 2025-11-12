@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "start": "ts-node src/Ejercicio2.ts",
-    "dev": "nodemon --execc ts-node src/index.ts",
+    "dev": "nodemon --execc ts-node src/.Ejercicio2.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
